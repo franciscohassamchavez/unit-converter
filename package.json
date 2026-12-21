@@ -1,0 +1,21 @@
+{
+  "name": "unit-converter",
+  "version": "1.0.0",
+  "description": "CLI to convert length, weight, temperature and currency",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/franciscohassamchavez/unit-converter.git"
+  },
+  "keywords": [],
+  "author": "Francisco Hassam Chavez Barboza",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/franciscohassamchavez/unit-converter/issues"
+  },
+  "homepage": "https://github.com/franciscohassamchavez/unit-converter#readme"
+}
