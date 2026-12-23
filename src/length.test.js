@@ -1,5 +1,5 @@
 import { test, expect } from 'vitest';
-import { lengthConversion } from './length.js';
+import { convertLength, lengthConversion } from './length.js';
 
 test.each([
   [1, 'km', 'm', 1000],
@@ -15,6 +15,6 @@ test.each([
   [1, 'mi', 'in', 63360],
   [5, 'm', 'm', 5],
   [0, 'km', 'mi', 0],
-])('Conversion from %d %s to %s = %d', (qty, unIn, unOut, rslt) => {
-  expect(lengthConversion(qty, unIn, unOut)).toBeCloseTo(rslt, 6);
+])('Conversion from %d %s to %s = %d', (amount, from, to, expected) => {
+  expect(convertLength(amount, from, to)).toBeCloseTo(expected, 6);
 });

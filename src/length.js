@@ -1,4 +1,4 @@
-const baseMeterUnits = {
+const metersPerUnit = {
   m: 1,
   km: 1000,
   cm: 0.01,
@@ -7,13 +7,13 @@ const baseMeterUnits = {
   in: 0.0254,
 };
 
-function lengthConversion(quantity, originUnit, destinyUnit) {
-  const factor = baseMeterUnits[originUnit];
+function convertLength(quantity, originUnit, targetUnit) {
+  const factor = metersPerUnit[originUnit];
   const meters = quantity * factor;
 
-  const factorResult = baseMeterUnits[destinyUnit];
+  const factorResult = metersPerUnit[targetUnit];
   const result = meters / factorResult;
   return result;
 }
 
-export { lengthConversion };
+export { convertLength };

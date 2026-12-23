@@ -1,2 +1,2 @@
-import { lengthConversion } from './length.js';
-import { weightConversion } from './weight.js';
+import { convertLength } from './length.js';
+import { convertWeight } from './weight.js';

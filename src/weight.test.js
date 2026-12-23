@@ -1,5 +1,5 @@
 import { test, expect } from 'vitest';
-import { weightConversion } from './weight.js';
+import { convertWeight, weightConversion } from './weight.js';
 
 test.each([
   [1, 'kg', 'g', 1000],
@@ -14,6 +14,6 @@ test.each([
   [100, 'g', 'oz', 3.527396],
   [3, 'kg', 'kg', 3],
   [0, 'lb', 'kg', 0],
-])('Conversion from %d %s to %s = %d', (qty, unIn, unOut, rslt) => {
-  expect(weightConversion(qty, unIn, unOut)).toBeCloseTo(rslt, 6);
+])('Conversion from %d %s to %s = %d', (amount, from, to, expected) => {
+  expect(convertWeight(amount, from, to)).toBeCloseTo(expected, 6);
 });
