@@ -1,5 +1,5 @@
 import { test, expect } from 'vitest';
-import { convertWeight, weightConversion } from './weight.js';
+import { convertWeight } from './weight.js';
 
 test.each([
   [1, 'kg', 'g', 1000],
